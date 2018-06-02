@@ -1,0 +1,2 @@
+The project QTwikeSimulator was created to simulate behavior of balancing algorithms in large battery stack.
+The code can be found under [QTwikeSimulator](https://github.com/hb9xcg/energex/tree/master/QTwikeSimulator).
