@@ -1,0 +1,1 @@
+The Mediator is the heart of the new battery management system. It contains an AtMega microprocessor and interfaces to the Twike board computer. A [block diagram](https://github.com/hb9xcg/energex/blob/master/mediator/doc/blockschaltbild.odg) explains its interaction with the Twike system and the [Supervisors](https://github.com/hb9xcg/energex/wiki/Supervisor).
