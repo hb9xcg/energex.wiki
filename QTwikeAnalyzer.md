@@ -1,5 +1,5 @@
-###Screenshot vom QTwikeAnalyzer
-![Decoding Twike protocol](http://energex.googlecode.com/svn/wiki/images/qtwikeanalyzer-log.png)
+The QTwikeAnalyzer application was created to reverse engineer the RS485 Twike communication protocol. But it's also useful for general debugging purpose of the Twike battery system.
+The source code can be found under [QTwikeAnalyzer](https://github.com/hb9xcg/energex/tree/master/QTwikeAnalyzer).
 
-Aufzeichnung eines Ladezyklus von einem NiCd Akku:
-![Ploting charge cycle](http://energex.googlecode.com/svn/wiki/images/qtwikeanalyzer-plot.png)
+### Screenshots
+
